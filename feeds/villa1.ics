@@ -7,7 +7,7 @@ UID:20261228140000-b93297200@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
-SUMMARY:Booking 93297200
+SUMMARY:Denise Blake
 DESCRIPTION:Arriving 28 Dec 2026\nDeparting 30 Dec 2026\n <a href='https://
  beds24.com/control.php?bookid=93297200'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=93297200
@@ -17,7 +17,7 @@ UID:20261230140000-b80038360@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270111
-SUMMARY:Booking 80038360
+SUMMARY:Ian and Chris McKeown
 DESCRIPTION:Arriving 30 Dec 2026\nDeparting 11 Jan 2027\n <a href='https://
  beds24.com/control.php?bookid=80038360'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=80038360
@@ -27,7 +27,7 @@ UID:20270115140000-b81036325@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270122
-SUMMARY:Booking 81036325
+SUMMARY:Mr Jason Moore
 DESCRIPTION:Arriving 15 Jan 2027\nDeparting 22 Jan 2027\n <a href='https://
  beds24.com/control.php?bookid=81036325'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=81036325
@@ -37,7 +37,7 @@ UID:20270123140000-b81648639@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270131
-SUMMARY:Booking 81648639
+SUMMARY:Cheryl Brunton
 DESCRIPTION:Arriving 23 Jan 2027\nDeparting 31 Jan 2027\n <a href='https://
  beds24.com/control.php?bookid=81648639'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=81648639
@@ -47,7 +47,7 @@ UID:20270204140000-b87602257@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270207
-SUMMARY:Booking 87602257
+SUMMARY:Natasha van Vuuren
 DESCRIPTION:Arriving 04 Feb 2027\nDeparting 07 Feb 2027\n <a href='https://
  beds24.com/control.php?bookid=87602257'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=87602257
@@ -57,7 +57,7 @@ UID:20270208140000-b91222507@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270215
-SUMMARY:Booking 91222507
+SUMMARY:Alastair Graeme Yule
 DESCRIPTION:Arriving 08 Feb 2027\nDeparting 15 Feb 2027\n <a href='https://
  beds24.com/control.php?bookid=91222507'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=91222507
@@ -67,7 +67,7 @@ UID:20270217140000-b98076056@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
-SUMMARY:Booking 98076056
+SUMMARY:Simon Balkwill
 DESCRIPTION:Arriving 17 Feb 2027\nDeparting 20 Feb 2027\n <a href='https://
  beds24.com/control.php?bookid=98076056'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=98076056
@@ -77,7 +77,7 @@ UID:20270222140000-b81743850@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270224
-SUMMARY:Booking 81743850
+SUMMARY:Sidetracks TOP27-18026
 DESCRIPTION:Arriving 22 Feb 2027\nDeparting 24 Feb 2027\n <a href='https://
  beds24.com/control.php?bookid=81743850'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=81743850
@@ -87,7 +87,7 @@ UID:20270304140000-b97784276@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Booking 97784276
+SUMMARY:Ronnie and Janet
 DESCRIPTION:Arriving 04 Mar 2027\nDeparting 05 Mar 2027\n <a href='https://
  beds24.com/control.php?bookid=97784276'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=97784276
@@ -97,7 +97,7 @@ UID:20270306140000-b94412506@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270308
-SUMMARY:Booking 94412506
+SUMMARY:Wiljan van den Berge
 DESCRIPTION:Arriving 06 Mar 2027\nDeparting 08 Mar 2027\n <a href='https://
  beds24.com/control.php?bookid=94412506'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=94412506
@@ -107,7 +107,7 @@ UID:20270308140000-b95156382@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270313
-SUMMARY:Booking 95156382
+SUMMARY:Mr Chris Macdonald
 DESCRIPTION:Arriving 08 Mar 2027\nDeparting 13 Mar 2027\n <a href='https://
  beds24.com/control.php?bookid=95156382'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=95156382
@@ -117,7 +117,7 @@ UID:20270313140000-b91377090@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270316
-SUMMARY:Booking 91377090
+SUMMARY:Hans-Jürgen Seidel
 DESCRIPTION:Arriving 13 Mar 2027\nDeparting 16 Mar 2027\n <a href='https://
  beds24.com/control.php?bookid=91377090'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=91377090
@@ -127,7 +127,7 @@ UID:20270317140000-b89417632@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270320
-SUMMARY:Booking 89417632
+SUMMARY:Mayke and Oscar Meewis
 DESCRIPTION:Arriving 17 Mar 2027\nDeparting 20 Mar 2027\n <a href='https://
  beds24.com/control.php?bookid=89417632'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=89417632
@@ -137,7 +137,7 @@ UID:20270503140000-b96755899@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270505
-SUMMARY:Booking 96755899
+SUMMARY:Ray Struthers
 DESCRIPTION:Arriving 03 May 2027\nDeparting 05 May 2027\n <a href='https://
  beds24.com/control.php?bookid=96755899'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=96755899
@@ -147,7 +147,7 @@ UID:20271124140000-b97987794@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271126
-SUMMARY:Booking 97987794
+SUMMARY:Sidetracks
 DESCRIPTION:Arriving 24 Nov 2027\nDeparting 26 Nov 2027\n <a href='https://
  beds24.com/control.php?bookid=97987794'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=97987794
@@ -157,7 +157,7 @@ UID:20271223140000-b98222056@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271228
-SUMMARY:Booking 98222056
+SUMMARY:Pam and Ian Wright
 DESCRIPTION:Arriving 23 Dec 2027\nDeparting 28 Dec 2027\n <a href='https://
  beds24.com/control.php?bookid=98222056'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=98222056
@@ -167,7 +167,7 @@ UID:20280304140000-b97987873@beds24.com
 DTSTAMP:20261230T000503
 DTSTART;VALUE=DATE:20280304
 DTEND;VALUE=DATE:20280306
-SUMMARY:Booking 97987873
+SUMMARY:Sidetracks
 DESCRIPTION:Arriving 04 Mar 2028\nDeparting 06 Mar 2028\n <a href='https://
  beds24.com/control.php?bookid=97987873'>view booking</a>
 URL;VALUE=URI:https://beds24.com/control.php?bookid=97987873

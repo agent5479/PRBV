@@ -24,6 +24,9 @@ jobs:
             local dest="$2"
             local tmp="${dest}.tmp"
             if curl -fsSL --max-time 25 "$url" -o "$tmp" && grep -q "BEGIN:VCALENDAR" "$tmp"; then
+              # --- BEGIN HOTFIX (2026-12-30): see docs/2026-12-30-booking-names-incident.md ---
+              if [ -f "$dest" ]; then python3 scripts/preserve_guest_names_hotfix.py "$tmp" "$dest"; fi
+              # --- END HOTFIX (2026-12-30) ---
               mv "$tmp" "$dest"
             else
               rm -f "$tmp"
